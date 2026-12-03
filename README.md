@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" alt="Logo Guilherme Borges Soluções Digitais" width="220"></p>
+
 <h1 align="center">Gui.dev</h1>
 <p align="center"><b>Sites e sistemas sob medida para negócios locais</b><br>
 Pousadas, hotéis, clínicas, barbearias e comércios: site bonito, rápido e seguro, com reservas, pagamentos e painel de gestão.</p>
