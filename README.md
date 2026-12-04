@@ -33,6 +33,18 @@ Site completo para pousadas, hotéis, resorts e clubes:
 
 `TanStack Start` · `React` · `Supabase` · `Mercado Pago` · `Vercel`
 
+### 🍔 Cardápio Digital · modelo para restaurantes
+<img src="assets/cardapio-digital.jpg" alt="Cardápio digital de demonstração" width="100%">
+
+Cardápio online para restaurantes, lanchonetes e deliveries:
+- Pedido direto pelo celular, com carrinho e entrega ou retirada
+- Pagamento online e **painel administrativo** com comandas
+- Cada cliente recebe o modelo com as cores, a logo e o cardápio dele
+
+`React` · `Vite` · `Tailwind` · `Supabase`
+
+[Ver demonstração →](https://cardapio-digital-template.vercel.app)
+
 ### 🔗 BioLink
 Construtor de páginas de links (estilo "link na bio") com painel para editar tudo sem código.
 
